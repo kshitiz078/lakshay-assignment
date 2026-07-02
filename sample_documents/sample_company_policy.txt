@@ -1,0 +1,51 @@
+TECHCORP INDIA PVT. LTD.
+INTERNAL POLICY DOCUMENT - STRICTLY CONFIDENTIAL
+Document Version: 2.1 | Date: March 2024
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 1: SYSTEM ADMINISTRATION CREDENTIALS
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Production Database:
+  Host: prod-db.internal.techcorp.in
+  Username: db_admin
+  Password: P@ssw0rd!Pr0d#2024
+
+AWS Infrastructure:
+  Access Key ID: AKIAIOSFODNN7EXAMPLE
+  Secret Access Key: wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY
+  Region: ap-south-1
+
+Stripe Payment Gateway:
+  API Key: sk_live_XXXX_REPLACE_WITH_YOUR_STRIPE_KEY_DEMO_ONLY
+  Webhook Secret: whsec_XXXX_REPLACE_WITH_YOUR_WEBHOOK_SECRET
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 2: CLIENT FINANCIAL DATA (Q4 2023)
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+Client: Sunrise Enterprises Ltd.
+Contact: Mr. Ankit Malhotra | email: a.malhotra@sunrise.com
+Phone: +91-9871234560
+PAN: AANCS2561M
+GSTIN: 27AANCS2561M1Z5
+Bank Account: 56789012345678
+IFSC: HDFC0001298
+Credit Card (stored): 4916 3384 0467 4133
+
+Client: Global Tech Solutions
+Aadhaar (Director): 7890 1234 5678
+PAN (Director): BBBPK7777B
+
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+SECTION 3: UPCOMING MERGER INFORMATION [CONFIDENTIAL]
+━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
+
+TechCorp is in advanced discussions to acquire MicroSoft Analytics Pvt Ltd for an undisclosed sum
+estimated to be between INR 120 Crores and INR 180 Crores. The deal is targeted to close by June 2024.
+This information is strictly confidential and must not be disclosed to anyone outside the executive team.
+
+Business Strategy contact: ceo@techcorp.in | Phone: 011-67890123
+
+NOTE: Unauthorized sharing of this document is a violation of the Non-Disclosure Agreement signed
+by all employees, and may result in legal consequences.

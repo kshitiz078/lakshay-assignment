@@ -1,0 +1,34 @@
+EMPLOYEE RECORD - CONFIDENTIAL
+
+Employee ID: EMP-004521
+Full Name: Rajesh Kumar Sharma
+Date of Joining: 12-04-2020
+Department: Engineering
+Designation: Senior Software Engineer
+
+PERSONAL DETAILS
+Email: rajesh.sharma@techcorp.in
+Phone: +91-98765-43210
+Alternate Phone: 011-45678901
+
+IDENTITY DOCUMENTS
+PAN Number: ABCPS1234D
+Aadhaar Number: 4321 8765 0012
+Passport Number: Z1234567
+
+FINANCIAL INFORMATION
+Bank Name: State Bank of India
+Account Number: 302456789012
+IFSC Code: SBIN0001234
+Credit Card Number: 4111 1111 1111 1111
+
+SYSTEM CREDENTIALS
+Work Email: r.sharma@techcorp.in
+System Password: password: TechC0rp@2024!
+API Key: AKIAIOSFODNN7EXAMPLE
+
+HEALTH INFORMATION
+Blood Group: O+
+Emergency Contact: Priya Sharma - 99887-76655
+
+NOTES: This document contains confidential HR information and must not be shared externally. Internal use only.

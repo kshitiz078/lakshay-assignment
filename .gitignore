@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+*.egg
+.Python
+venv/
+.venv/
+*.env
+.env
+chroma_db/
+uploads/
+
+# Frontend
+node_modules/
+dist/
+build/
+.vite/
+*.local
+
+# General
+.DS_Store
+.idea/
+.vscode/
+*.log
+*.lock
+
+# Docker
+.dockerignore

@@ -1,0 +1,6 @@
+employee_id,name,email,phone,pan_number,aadhaar,bank_account,credit_card,api_key,salary
+EMP001,Aarav Singh,aarav.singh@company.com,+91-9876543210,ABCDE1234F,1234 5678 9012,9876543210123,4539 1488 0343 6467,sk-proj-abcdefghijklmnopqrstuvwxyz1234567890ABCDE,85000
+EMP002,Priya Patel,priya.patel@startup.io,9988776655,FGHIJ5678K,9876 5432 1098,1234567890123456,5500 0000 0000 0004,,72000
+EMP003,Rahul Verma,rahul.verma@enterprise.net,011-24567890,KLMNO9012P,5678 9012 3456,654321098765,374251018720018,AIzaSyAxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx,91000
+EMP004,Sneha Reddy,sneha.r@techfirm.co.in,+91 8765432109,PQRST3456Q,2345 6789 0123,12345678901234,6011111111111117,AKIAIOSFODNN7EXAMPLE,68500
+EMP005,Vikram Rao,vikram.rao@consultancy.com,80-99887766,UVWXY7890R,8901 2345 6789,9876012345678,,ghp_AbCdEfGhIjKlMnOpQrStUvWxYz123456,110000
